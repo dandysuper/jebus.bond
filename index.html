@@ -4,103 +4,234 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Daniil Burykin — jebus.bond</title>
-  <meta name="description" content="Daniil Burykin — Swift, systems and AI agent skills. Portfolio of dandysuper / thejebus." />
-  <meta name="theme-color" content="#09090b" />
+  <meta name="description" content="Daniil Burykin: Swift, systems and AI-agent skills. Mac apps, emulator builds, browser games and small tools that do one thing well." />
+  <meta name="theme-color" content="#ecedf1" />
   <meta property="og:title" content="Daniil Burykin — jebus.bond" />
-  <meta property="og:description" content="Swift, systems & AI agent skills. Small tools that do one thing well." />
+  <meta property="og:description" content="Swift, systems &amp; AI-agent skills. Small tools that do one thing well." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://jebus.bond/" />
+  <meta property="og:image" content="https://jebus.bond/assets/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
   <link rel="canonical" href="https://jebus.bond/" />
   <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="stylesheet" href="/style.css" />
+  <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
-  <div class="noise" aria-hidden="true"></div>
-  <div class="glow" aria-hidden="true"></div>
+  <a class="skip" href="#main">Skip to content</a>
 
-  <header class="top">
-    <a class="mark" href="/">jebus<span>.bond</span></a>
-    <div class="clock-wrap">
-      <span class="dot" aria-hidden="true"></span>
-      <span class="clock" id="clock" title="Local time, Asia/Almaty">ALMT --:--:--</span>
-    </div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="laurel" viewBox="0 0 16 24">
+      <path d="M13 22C6 19 3 13 5 4" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+      <g fill="currentColor">
+        <ellipse cx="6.6" cy="3" rx="1.7" ry="3" transform="rotate(22 6.6 3)"/>
+        <ellipse cx="2.4" cy="8" rx="1.7" ry="3" transform="rotate(-28 2.4 8)"/>
+        <ellipse cx="8" cy="9" rx="1.7" ry="3" transform="rotate(38 8 9)"/>
+        <ellipse cx="3" cy="14" rx="1.7" ry="3" transform="rotate(-48 3 14)"/>
+        <ellipse cx="9.4" cy="14.6" rx="1.7" ry="3" transform="rotate(26 9.4 14.6)"/>
+        <ellipse cx="6" cy="19.4" rx="1.7" ry="3" transform="rotate(-66 6 19.4)"/>
+      </g>
+    </symbol>
+    <symbol id="chev" viewBox="0 0 16 16"><path d="M6 3.5 10.5 8 6 12.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="tick" viewBox="0 0 16 16"><path d="m4.2 8.4 2.5 2.6 5-6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <header class="nav">
+    <nav aria-label="Main">
+      <div class="nav-side">
+        <a href="#work">Work</a>
+        <a href="#about" class="wide">About</a>
+        <a href="#story" class="wide">Story</a>
+      </div>
+      <a class="logo" href="#top" aria-label="jebus.bond, back to top">jebus</a>
+      <div class="nav-side">
+        <a href="#ideas" class="wide">Ideas</a>
+        <a href="#contact">Contact</a>
+        <a href="https://github.com/dandysuper" class="wide" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </nav>
   </header>
 
-  <main>
-    <section class="hero">
-      <p class="eyebrow mono reveal" style="--d: 0">Daniil Burykin — portfolio</p>
-      <h1 class="name reveal" style="--d: 1">Daniil<br /><span class="outline">Burykin</span></h1>
-      <p class="tag reveal" style="--d: 2">Swift, systems &amp; AI-agent skills.<br />I ship small tools that do one thing well.</p>
-      <p class="status mono reveal" style="--d: 3"><span class="pulse" aria-hidden="true"></span>open to weird projects</p>
-
-      <ul class="facts reveal" style="--d: 4">
-        <li><span class="k">01</span>WhisperFly — on-device audio transcription in Swift</li>
-        <li><span class="k">02</span>emulator internals — Exynos / Xclipse</li>
-        <li><span class="k">03</span>ClawHub publisher — 13k+ downloads</li>
-      </ul>
+  <main id="main">
+    <section class="hero" id="top">
+      <canvas class="arcs" data-arcs="light" aria-hidden="true"></canvas>
+      <p class="badge"><svg><use href="#laurel"/></svg>Open to weird projects<svg class="flip"><use href="#laurel"/></svg></p>
+      <h1 class="display" data-split>Swift, systems and AI&#8209;agent skills</h1>
+      <div class="cast" aria-hidden="true">
+        <img class="cast-key" src="/assets/key.webp" width="420" height="395" alt="" />
+        <img class="cast-leo" src="/assets/leo-wave.webp" width="629" height="760" alt="" fetchpriority="high" />
+        <img class="cast-cloud" src="/assets/cloud.webp" width="420" height="401" alt="" />
+      </div>
+      <p class="lead">I’m Daniil Burykin. I make Mac apps, emulator builds, browser games and skills for AI&nbsp;agents.</p>
+      <div class="buttons">
+        <a class="btn btn-blue" href="#work">See the work</a>
+        <a class="btn btn-white" href="#contact">Get in touch</a>
+      </div>
     </section>
 
-    <section class="links">
-      <p class="section-label mono reveal" style="--d: 5">// elsewhere</p>
+    <section class="work wrap" id="work">
+      <div class="work-head">
+        <h2 class="h2" data-split>Selected work</h2>
+        <p>Six things you can open right now: install them, play them or read the code.</p>
+      </div>
 
-      <a class="row reveal" style="--d: 6" href="https://github.com/dandysuper" target="_blank" rel="noopener">
-        <span class="idx mono">01</span>
-        <span class="what">
-          <span class="service">GitHub</span>
-          <span class="blurb">code &amp; experiments</span>
-        </span>
-        <span class="handle mono">@dandysuper</span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
+      <div class="cards">
+        <article class="card c-whisper" data-rise>
+          <span class="tag">Mac app</span>
+          <h3>WhisperFly</h3>
+          <p>Hold fn, talk, let go. Clean text appears in any app.</p>
+          <img src="/assets/whisperfly.webp" width="591" height="633" alt="" loading="lazy" />
+          <span class="fact"><svg><use href="#laurel"/></svg><b>Free</b><small>open source</small><svg class="flip"><use href="#laurel"/></svg></span>
+          <a class="btn btn-white" href="https://whisperfly.jebus.bond/" target="_blank" rel="noopener">Get the app<span class="sr"> WhisperFly</span><svg><use href="#chev"/></svg></a>
+        </article>
 
-      <a class="row reveal" style="--d: 7" href="https://clawhub.ai/dandysuper" target="_blank" rel="noopener">
-        <span class="idx mono">02</span>
-        <span class="what">
-          <span class="service">ClawHub</span>
-          <span class="blurb">agent skills &amp; plugins</span>
-        </span>
-        <span class="handle mono">clawhub.ai/dandysuper</span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
+        <article class="card c-kage" data-rise>
+          <span class="tag">Game</span>
+          <h3>Kage: Ninja of the Wind</h3>
+          <p>An open-world ninja RPG where code draws every sprite and plays every song.</p>
+          <img src="/assets/kage.webp" width="640" height="631" alt="" loading="lazy" />
+          <span class="fact"><svg><use href="#laurel"/></svg><b>345 KB</b><small>of Lua</small><svg class="flip"><use href="#laurel"/></svg></span>
+          <a class="btn btn-white" href="https://dandysuper.github.io/kage-ninja-of-the-wind/play/" target="_blank" rel="noopener">Play it<span class="sr"> Kage</span><svg><use href="#chev"/></svg></a>
+        </article>
 
-      <a class="row reveal" style="--d: 8" href="https://t.me/thejebus" target="_blank" rel="noopener">
-        <span class="idx mono">03</span>
-        <span class="what">
-          <span class="service">Telegram</span>
-          <span class="blurb">updates &amp; drops</span>
-        </span>
-        <span class="handle mono">@thejebus</span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
+        <article class="card c-clicked" data-rise>
+          <span class="tag">Android app</span>
+          <h3>Clicked</h3>
+          <p>A viral clip studio and an AI code workspace in one app.</p>
+          <img src="/assets/clicked.webp" width="640" height="614" alt="" loading="lazy" />
+          <a class="btn btn-white" href="https://clipviral.jebus.bond/" target="_blank" rel="noopener">See details<span class="sr"> about Clicked</span><svg><use href="#chev"/></svg></a>
+        </article>
 
-      <a class="row reveal" style="--d: 9" href="https://www.instagram.com/daburkin/" target="_blank" rel="noopener">
-        <span class="idx mono">04</span>
-        <span class="what">
-          <span class="service">Instagram</span>
-          <span class="blurb">the non-technical feed</span>
-        </span>
-        <span class="handle mono">@daburkin</span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
+        <article class="card c-eden" data-rise>
+          <span class="tag">Emulator internals</span>
+          <h3>Eden Exynos</h3>
+          <p>An Eden emulator fork tuned for Samsung’s Exynos and Xclipse chips.</p>
+          <img src="/assets/eden.webp" width="640" height="624" alt="" loading="lazy" />
+          <a class="btn btn-ink" href="https://github.com/dandysuper/eden-exynos2200" target="_blank" rel="noopener">Read the code<span class="sr"> of Eden Exynos</span><svg><use href="#chev"/></svg></a>
+        </article>
 
-      <a class="row reveal" style="--d: 10" href="https://x.com/sheeshoki" target="_blank" rel="noopener">
-        <span class="idx mono">05</span>
-        <span class="what">
-          <span class="service">X</span>
-          <span class="blurb">thoughts, briefly</span>
-        </span>
-        <span class="handle mono">@sheeshoki</span>
-        <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
-      </a>
+        <article class="card c-ape" data-rise>
+          <span class="tag">AI agent</span>
+          <h3>ApeGuard</h3>
+          <p>Checks a Solana token before you buy, and cites a source for every number.</p>
+          <img src="/assets/apeguard.webp" width="587" height="640" alt="" loading="lazy" />
+          <a class="btn btn-white" href="https://apeguard.jebus.bond" target="_blank" rel="noopener">Try it<span class="sr"> ApeGuard</span><svg><use href="#chev"/></svg></a>
+        </article>
+
+        <article class="card c-stars" data-rise>
+          <span class="tag">Game</span>
+          <h3>Star Chasers</h3>
+          <p>Build a rocket, fly it yourself, then walk the Moon and Mars.</p>
+          <img src="/assets/stars.webp" width="614" height="633" alt="" loading="lazy" />
+          <a class="btn btn-white" href="https://dandysuper.github.io/star-chasers/" target="_blank" rel="noopener">Play it<span class="sr"> Star Chasers</span><svg><use href="#chev"/></svg></a>
+        </article>
+      </div>
+    </section>
+
+    <section class="dark" id="about">
+      <canvas class="arcs" data-arcs="dark" aria-hidden="true"></canvas>
+      <div class="title">
+        <p class="badge"><svg><use href="#laurel"/></svg>About<svg class="flip"><use href="#laurel"/></svg></p>
+        <h2 class="mega" data-split>One person</h2>
+        <p class="lead">Different platforms, different languages. The same pair of hands behind every launch.</p>
+      </div>
+
+      <div class="tiles">
+        <a class="tile" href="https://clawhub.ai/dandysuper" target="_blank" rel="noopener">
+          <img src="/assets/box.webp" width="389" height="420" alt="" loading="lazy" />
+          <strong>14 000+</strong>
+          <span>Downloads of my agent skills on ClawHub</span>
+        </a>
+        <a class="tile" href="https://clawhub.ai/dandysuper" target="_blank" rel="noopener">
+          <img src="/assets/robot.webp" width="397" height="420" alt="" loading="lazy" />
+          <strong>5 skills</strong>
+          <span>Published for AI agents</span>
+        </a>
+        <a class="tile" href="https://github.com/dandysuper?tab=repositories" target="_blank" rel="noopener">
+          <img src="/assets/folders.webp" width="384" height="420" alt="" loading="lazy" />
+          <strong>26 repos</strong>
+          <span>Public on GitHub, weird ones included</span>
+        </a>
+      </div>
+
+      <p class="skills display" data-light>One compact workshop: <u>Swift</u>, <u>systems</u>, <u>AI&nbsp;agents</u>, <u>games</u> and the <u>web</u>.</p>
+
+      <div class="dark-cta">
+        <p>The code lives on GitHub, half-finished experiments and all.</p>
+        <a class="btn btn-blue" href="https://github.com/dandysuper" target="_blank" rel="noopener">Browse GitHub</a>
+      </div>
+    </section>
+
+    <section class="story wrap" id="story">
+      <div class="title">
+        <p class="badge"><svg><use href="#laurel"/></svg>My story<svg class="flip"><use href="#laurel"/></svg></p>
+        <h2 class="mega" data-split>How it went</h2>
+      </div>
+      <ol class="log">
+        <li data-rise><time datetime="2025-09">Sep 2025</time><p>The GitHub account opens. The commits start.</p></li>
+        <li data-rise><time datetime="2026-03">Mar 2026</time><p>WhisperFly begins: a Mac menu-bar app that types what you say.</p></li>
+        <li data-rise><time datetime="2026-09">Sep 2026</time><p>Eden Exynos, an emulator fork tuned for the Galaxy S22’s chip.</p></li>
+        <li data-rise><time datetime="2026-10">Oct 2026</time><p>Star Chasers, a rocket game built for NASA Space Apps 2026.</p></li>
+        <li data-rise><time datetime="2026-11">Nov 2026</time><p>Kage, a whole ninja RPG inside the TIC-80 fantasy console.</p></li>
+        <li data-rise><time datetime="2026-12">Dec 2026</time><p>ApeGuard, for the Superteam x CoinGecko AI agents hackathon.</p></li>
+      </ol>
+    </section>
+
+    <section class="statement">
+      <canvas class="arcs" data-arcs="light" aria-hidden="true"></canvas>
+      <p class="display" data-split>I ship small tools that do one thing well.</p>
+      <div class="who">
+        <img src="/assets/avatar.webp" width="112" height="112" alt="" loading="lazy" />
+        <p><b>Daniil Burykin</b><span>@dandysuper</span></p>
+      </div>
+    </section>
+
+    <section class="dark ideas" id="ideas">
+      <div class="title">
+        <p class="badge"><svg><use href="#laurel"/></svg>Ideas<svg class="flip"><use href="#laurel"/></svg></p>
+        <h2 class="mega" data-split>Bring a weird one</h2>
+      </div>
+      <div class="belt" aria-label="Things already built">
+        <ul>
+          <li>Make a Mac type what you say</li>
+          <li>Fit an open-world RPG in one Lua file</li>
+          <li>Tune an emulator for one phone chip</li>
+          <li>Teach an agent to send stickers</li>
+          <li>Fly a homemade rocket to Mars</li>
+          <li>Make a memecoin checker cite its sources</li>
+          <li>Plan an Android 17 port for a Galaxy A51</li>
+        </ul>
+      </div>
+      <div class="pitch">
+        <img src="/assets/leo-laptop.webp" width="585" height="640" alt="" loading="lazy" />
+        <h3>You bring the idea.<br />I’ll bring the laptop.</h3>
+        <a class="btn btn-blue" href="https://t.me/thejebus" target="_blank" rel="noopener">Message me on Telegram</a>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="title">
+        <p class="badge"><svg><use href="#laurel"/></svg>Elsewhere<svg class="flip"><use href="#laurel"/></svg></p>
+        <h2 class="mega" data-split>Say hi</h2>
+      </div>
+      <ul class="links">
+        <li><a href="https://t.me/thejebus" target="_blank" rel="noopener"><small>Telegram</small>@thejebus</a></li>
+        <li><a href="https://github.com/dandysuper" target="_blank" rel="noopener"><small>GitHub</small>@dandysuper</a></li>
+        <li><a href="https://clawhub.ai/dandysuper" target="_blank" rel="noopener"><small>ClawHub</small>dandysuper</a></li>
+        <li><a href="https://www.instagram.com/daburkin/" target="_blank" rel="noopener"><small>Instagram</small>@daburkin</a></li>
+        <li><a href="https://x.com/sheeshoki" target="_blank" rel="noopener"><small>X</small>@sheeshoki</a></li>
+      </ul>
+      <div class="wordmark" aria-hidden="true">jebus</div>
     </section>
   </main>
 
-  <footer class="bottom">
-    <span class="mono">© 2026 Daniil Burykin</span>
-    <span class="mono dim">hosted on GitHub Pages</span>
+  <footer class="foot">
+    <span>© 2026 Daniil Burykin</span>
+    <a href="#top">Back to top</a>
+    <span><span id="clock" title="Local time, Asia/Almaty">ALMT --:--</span> · Hosted on GitHub Pages</span>
   </footer>
 
   <script src="/main.js" defer></script>
